@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <!--Один блок ліворуч, один праворуч -->
+    <div class="layout">
+      <div class="layout__left">Block</div>
+      <div class="layout__right">Block</div>
+    </div>
+
+    <!-- Один блок ліворуч, три блоки праворуч -->
+    <div class="layout">
+      <div class="layout__left">Block</div>
+      <div class="layout__right">Block</div>
+      <div class="layout__right">Block</div>
+      <div class="layout__right">Block</div>
+    </div>
+
+    <!--  Два блоки ліворуч, два праворуч -->
+    <div class="layout">
+      <div class="layout__left">Block</div>
+      <div class="layout__left">Block</div>
+      <div class="layout__right">Block</div>
+      <div class="layout__right">Block</div>
+    </div>
+
+    <!-- 4. Великий та два маленьких справа -->
+    <div class="layout">
+      <div class="layout__combo-right">
+        <div class="layout__combo-right-main layout__combo-right-main--tall">Block</div>
+        <div class="layout__combo-right-nested">
+          <div class="layout__combo-right-nested-item">Block</div>
+          <div class="layout__combo-right-nested-item">Block</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Великий та два маленьких по центру -->
+    <div class="layout">
+      <div class="layout__combo-center">
+        <div class="layout__combo-center-main">Block</div>
+        <div class="layout__combo-center-nested">Block</div>
+        <div class="layout__combo-center-nested-item">Block</div>
+        <div class="layout__combo-center-nested-item">Block</div>
+      </div>
+    </div>
+  </body>
+
+</html>
